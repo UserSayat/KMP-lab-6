@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Лабораторная 6</string>
+    <string name="view_tasks">Задачи · View и фрагменты</string>
+    <string name="compose_tasks">Задачи · Compose</string>
+    <string name="open_compose">Открыть вариант Compose</string>
+    <string name="open_views">Вернуться к варианту View</string>
+    <string name="task_first">Купить молоко</string>
+    <string name="task_second">Сделать уроки</string>
+    <string name="task_third">Позвонить маме</string>
+    <string name="task_fourth">Собрать рюкзак</string>
+    <string name="unknown_task">Задача не найдена</string>
+    <string name="saved_count">Сохранённый счётчик: %1$d</string>
+    <string name="temporary_count">Счётчик без сохранения: %1$d</string>
+    <string name="increment">Увеличить оба счётчика</string>
+    <string name="back_to_list">Назад к списку</string>
+</resources>

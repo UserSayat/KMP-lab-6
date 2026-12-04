@@ -1,0 +1,4 @@
+<resources>
+    <integer name="task_columns">1</integer>
+    <dimen name="screen_padding">20dp</dimen>
+</resources>
