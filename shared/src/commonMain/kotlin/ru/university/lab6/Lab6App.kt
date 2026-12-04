@@ -1,5 +1,7 @@
 package ru.university.lab6
 
+import androidx.compose.animation.EnterTransition
+import androidx.compose.animation.ExitTransition
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -97,7 +99,15 @@ fun Lab6App(
             BoxWithConstraints(Modifier.fillMaxSize().padding(insets)) {
                 val listColumns = columns ?: if (maxWidth < 600.dp) 1 else 2
                 val padding = screenPadding ?: if (maxWidth > maxHeight) 12.dp else 20.dp
-                NavHost(navController = navController, startDestination = TaskListRoute) {
+                NavHost(
+                    navController = navController,
+                    startDestination = TaskListRoute,
+                    modifier = Modifier.fillMaxSize(),
+                    enterTransition = { EnterTransition.None },
+                    exitTransition = { ExitTransition.None },
+                    popEnterTransition = { EnterTransition.None },
+                    popExitTransition = { ExitTransition.None }
+                ) {
                     composable<TaskListRoute> {
                         TaskList(listColumns, padding, onOpenViews) { id ->
                             navController.navigate(TaskDetailRoute(id))
